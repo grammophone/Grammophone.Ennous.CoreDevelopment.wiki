@@ -8,3 +8,6 @@ Currently there are three main projects producing executables in the solution:
 There is also an F# project, the `LXXCombiner`, which combines sources of Septuagint Old Testament into one file, which is already included inside the `Gramma.Inference.Trainer/Training sets/LXX` folder. 
 
 For more information about the sources used for training, see [`Gramma.LanguageModel.Greek.TrainingSources`](https://github.com/grammophone/Gramma.LanguageModel.Greek.TrainingSources).
+
+Please note that the required file `Gramma.Inference.Trainer/Training sets/Perseus/greek.morph.xml` is too large to be included in the repository.
+Please extract it from `Gramma.Inference.Trainer/Training sets/Perseus/greek.morph.zip`.
